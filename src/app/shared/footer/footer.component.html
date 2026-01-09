@@ -1,0 +1,9 @@
+
+<footer class="footer">
+  <ul>
+    <li *ngFor="let link of footerLinks">
+      <a [href]="link.href">{{ link.label }}</a>
+    </li>
+  </ul>
+  <p>© 2026 DevSite. All rights reserved.</p>
+</footer>

@@ -1,0 +1,219 @@
+$primary: #2563eb;
+$primary-light: #3b82f6;
+$dark: #0f172a;
+$gray: #64748b;
+$bg-light: #f8fafc;
+$radius: 12px;
+$transition: 0.3s ease;
+
+/* =====================
+   HEADER
+===================== */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+  animation: slideDown 0.6s ease;
+}
+
+.nav {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+
+  .logo {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: $primary;
+    text-decoration: none;
+  }
+
+  /* ===== NAV LIST ===== */
+  .nav-list {
+    list-style: none;
+    display: flex;
+    gap: 1.8rem;
+
+    a {
+      text-decoration: none;
+      color: $dark;
+      font-weight: 500;
+      position: relative;
+
+      &::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: -4px;
+        width: 0;
+        height: 2px;
+        background: $primary;
+        transition: width $transition;
+      }
+
+      &:hover::after {
+        width: 100%;
+      }
+    }
+  }
+
+  /* ===== RIGHT ACTION ===== */
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+}
+
+/* =====================
+   BUTTON
+===================== */
+
+.btn {
+  padding: 0.75rem 1.6rem;
+  border-radius: $radius;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all $transition;
+
+  &--primary {
+    position: relative;
+    background: linear-gradient(
+      135deg,
+      $primary 0%,
+      $primary-light 50%,
+      lighten($primary-light, 8%) 100%
+    );
+    color: #fff;
+    border: none;
+    overflow: hidden;
+    box-shadow:
+      0 6px 18px rgba($primary, 0.35),
+      inset 0 1px 0 rgba(255, 255, 255, 0.2);
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 120%;
+      height: 100%;
+      background: linear-gradient(
+        120deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.45) 50%,
+        transparent 100%
+      );
+      transition: left 0.6s ease;
+    }
+
+    &:hover {
+      transform: translateY(-4px) scale(1.02);
+      box-shadow:
+        0 18px 40px rgba($primary, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+
+      &::before {
+        left: 120%;
+      }
+    }
+
+    &:active {
+      transform: translateY(0) scale(0.98);
+    }
+  }
+}
+
+/* =====================
+   MENU TOGGLE ICON
+===================== */
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: $dark;
+    margin: 5px 0;
+    transition: all 0.3s ease;
+  }
+}
+
+/* =====================
+   MOBILE
+===================== */
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+  .nav-list.is-open ~ .nav-actions .menu-toggle {
+    span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    span:nth-child(2) {
+      opacity: 0;
+    }
+
+    span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+  }
+  .nav-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #fff;
+    flex-direction: column;
+    gap: 1.2rem;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+
+    /* hidden state */
+    opacity: 0;
+    transform: translateY(-10px);
+    pointer-events: none;
+    transition: all 0.35s ease;
+
+    &.is-open {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+      margin: 0;
+    }
+
+    a {
+      font-size: 1rem;
+    }
+  }
+}
+
+/* =====================
+   ANIMATION
+===================== */
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

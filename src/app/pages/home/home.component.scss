@@ -1,0 +1,313 @@
+/* =====================
+   VARIABLES
+===================== */
+$primary: #2563eb;
+$primary-light: #3b82f6;
+$dark: #0f172a;
+$gray: #64748b;
+$bg-light: #f8fafc;
+$radius: 12px;
+$transition: 0.3s ease;
+
+/* =====================
+   GLOBAL
+===================== */
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.btn {
+  padding: 0.75rem 1.6rem;
+  border-radius: $radius;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all $transition;
+
+  &--primary {
+    position: relative;
+    background: linear-gradient(
+      135deg,
+      $primary 0%,
+      $primary-light 50%,
+      lighten($primary-light, 8%) 100%
+    );
+    color: #fff;
+    border: none;
+    overflow: hidden;
+    box-shadow:
+      0 6px 18px rgba($primary, 0.35),
+      inset 0 1px 0 rgba(255, 255, 255, 0.2);
+
+    transition:
+      transform 0.25s ease,
+      box-shadow 0.25s ease,
+      background 0.3s ease;
+
+    /* SHINE EFFECT */
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 120%;
+      height: 100%;
+      background: linear-gradient(
+        120deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.45) 50%,
+        transparent 100%
+      );
+      transition: left 0.6s ease;
+    }
+
+    &:hover {
+      transform: translateY(-4px) scale(1.02);
+      box-shadow:
+        0 18px 40px rgba($primary, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+
+      &::before {
+        left: 120%;
+      }
+    }
+
+    &:active {
+      transform: translateY(0) scale(0.98);
+      box-shadow:
+        0 8px 18px rgba($primary, 0.35),
+        inset 0 3px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    &:focus-visible {
+      outline: none;
+      box-shadow:
+        0 0 0 3px rgba($primary, 0.4),
+        0 18px 40px rgba($primary, 0.45);
+    }
+  }
+
+  &--outline {
+    background: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+
+    &:hover {
+      border: 2px solid $primary;
+      background: $primary;
+      color: #fff;
+    }
+  }
+}
+
+/* =====================
+   HERO
+===================== */
+.hero{
+  background-image: url('/assets/images/hero-images-bg.jpg');
+  background-size: cover;
+  width: 100%;
+}
+.hero-container {
+  max-width: 120rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  padding: 4rem 2rem;
+
+
+  &-content {
+    animation: fadeLeft 0.8s ease;
+  }
+
+  h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    font-size: 1.1rem;
+    color: #fff;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+  }
+
+  &-cta {
+    display: flex;
+    gap: 1.2rem;
+  }
+
+  img {
+    animation: float 3s ease-in-out infinite;
+  }
+}
+
+/* =====================
+   FEATURES
+===================== */
+.features {
+  background: $bg-light;
+  padding: 5rem 2rem;
+
+  &-list {
+    max-width: 120rem;
+    margin: auto;
+    display: grid;
+    gap: 2.4rem;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+}
+
+.feature-card {
+  background: #fff;
+  padding: 2.4rem 2rem;
+  border-radius: $radius;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  transition: all $transition;
+  animation: fadeUp 0.6s ease both;
+
+  img {
+    width: 48px;
+    margin-bottom: 1.2rem;
+  }
+
+  h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.6rem;
+  }
+
+  p {
+    color: $gray;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  &:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+  }
+}
+
+/* =====================
+   TESTIMONIALS
+===================== */
+.testimonials {
+  padding: 5rem 2rem;
+  text-align: center;
+
+  h2 {
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+  }
+}
+
+.test-list {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+
+  @media (max-width: 1024px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.test-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: $radius;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  animation: fadeUp 0.6s ease both;
+
+  p {
+    font-style: italic;
+    margin-bottom: 1rem;
+    color: $dark;
+  }
+
+  span {
+    font-size: 0.9rem;
+    color: $gray;
+  }
+}
+
+
+
+/* =====================
+   ANIMATIONS
+===================== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-18px);
+  }
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+
+    &-cta {
+      justify-content: center;
+    }
+  }
+
+  .nav-list {
+    display: none;
+  }
+}

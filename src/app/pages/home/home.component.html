@@ -1,0 +1,35 @@
+
+
+<section class="hero">
+  <div class="hero-container">
+    <div class="hero-content">
+      <h1>{{ hero.title }}</h1>
+      <p>{{ hero.subtitle }}</p>
+      <div class="hero-cta">
+        <button class="btn btn--primary">{{ hero.ctaPrimary }}</button>
+        <button class="btn btn--outline">{{ hero.ctaSecondary }}</button>
+      </div>
+    </div>
+    <img [src]="hero.imageUrl" alt="Hero image">
+  </div>
+</section>
+
+<section id="features" class="features">
+  <div class="features-list">
+    <div class="feature-card" *ngFor="let f of features">
+      <img [src]="f.icon" alt="{{ f.title }} icon">
+      <h3>{{ f.title }}</h3>
+      <p>{{ f.desc }}</p>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials" class="testimonials">
+  <h2>Testimonials</h2>
+  <div class="test-list">
+    <div *ngFor="let t of testimonials" class="test-card">
+      <p>"{{ t.comment }}"</p>
+      <span>- {{ t.name }}, {{ t.position }}</span>
+    </div>
+  </div>
+</section>

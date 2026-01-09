@@ -1,0 +1,25 @@
+<header class="header">
+  <nav class="nav">
+    <a class="logo" routerLink="/">DevSite</a>
+
+    <!-- NAV LIST -->
+    <ul class="nav-list" [class.is-open]="menuOpen">
+      <li><a routerLink="/" (click)="closeMenu()">Home</a></li>
+      <li><a fragment="features" (click)="closeMenu()">Features</a></li>
+      <li><a fragment="testimonials" (click)="closeMenu()">Testimonials</a></li>
+      <li><a routerLink="/contact" (click)="closeMenu()">Contact</a></li>
+    </ul>
+
+    <!-- ACTION -->
+    <div class="nav-actions">
+      <div class="btn btn--primary">Sign In</div>
+
+      <!-- MOBILE ICON -->
+      <button class="menu-toggle" (click)="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+</header>

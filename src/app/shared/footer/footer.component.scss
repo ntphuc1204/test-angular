@@ -1,0 +1,40 @@
+$primary: #2563eb;
+$primary-light: #3b82f6;
+$dark: #0f172a;
+$gray: #64748b;
+$bg-light: #f8fafc;
+$radius: 12px;
+$transition: 0.3s ease;
+
+/* =====================
+   FOOTER
+===================== */
+.footer {
+  background: $dark;
+  color: #cbd5f5;
+  padding: 1rem 2rem;
+  text-align: center;
+
+  ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.6rem;
+    margin-bottom: 1rem;
+    padding: 0;
+
+    a {
+      color: #cbd5f5;
+      text-decoration: none;
+      transition: color $transition;
+
+      &:hover {
+        color: #fff;
+      }
+    }
+  }
+
+  p {
+    font-size: 0.85rem;
+  }
+}
