@@ -1,89 +1,61 @@
 export const HERO_DATA = {
-  title: 'Build Amazing Products with DevSite',
-  subtitle: 'We take your ideas and make them REAL.',
-  ctaPrimary: 'Get Started',
-  ctaSecondary: 'Learn More',
-  imageUrl: 'assets/images/hero-images.png'
+  title: 'Welcome to FTU SHOP',
+  subtitle: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.',
+  ctaPrimary: 'MUA NGAY',
+  imageUrl: 'assets/images/hero-images.png',
+  imageTopUrl: 'assets/images/hero-image-top.png',
+  imageBottomUrl: 'assets/images/hero-image-bottom.png'
 };
 
 export const FEATURES_DATA = [
   {
-    icon: 'assets/icons/feature01.svg',
-    title: 'Fast & Secure',
-    desc: 'High performance & secure codebase'
+    icon: 'assets/images/feature01.png',
+    title: 'Hoodie FTU',
+    price: '399.000',
+    priceOld: '399.000',
+    colors: ['blue', 'red', 'gray'],
+    sizes: ['S', 'M', 'L']
   },
   {
-    icon: 'assets/icons/feature02.svg',
-    title: 'Responsive UI',
-    desc: 'Looks great on mobile & desktop'
+    icon: 'assets/images/feature02.png',
+    title: 'Boober FTU',
+    price: '399.000',
+    colors: ['black'],
+    sizes: ['M', 'L', 'XL']
   },
   {
-    icon: 'assets/icons/feature03.svg',
-    title: 'Easy Integration',
-    desc: 'Connect with APIs quickly'
+    icon: 'assets/images/feature03.png',
+    title: 'Áo phông 1960',
+    price: '399.000',
+    priceOld: '399.000',
+    colors: ['white', 'gray'],
+    sizes: ['S', 'M']
   },
   {
-    icon: 'assets/icons/feature03.svg',
-    title: 'Easy Integration',
-    desc: 'Connect with APIs quickly'
-  },
-  {
-    icon: 'assets/icons/feature03.svg',
-    title: 'Easy Integration',
-    desc: 'Connect with APIs quickly'
-  },
-  {
-    icon: 'assets/icons/feature03.svg',
-    title: 'Easy Integration',
-    desc: 'Connect with APIs quickly'
-  },
-  {
-    icon: 'assets/icons/feature01.svg',
-    title: 'Fast & Secure',
-    desc: 'High performance & secure codebase'
-  },
-  {
-    icon: 'assets/icons/feature02.svg',
-    title: 'Responsive UI',
-    desc: 'Looks great on mobile & desktop'
+    icon: 'assets/images/feature04.png',
+    title: 'Áo phông FTU',
+    price: '399.000',
+    priceOld: '',
+    colors: ['white', 'gray'],
+    sizes: ['S', 'M']
   }
 ];
-
-export const TESTIMONIALS_DATA = [
-  {
-    name: 'Alice Nguyen',
-    position: 'CEO, TechOne',
-    comment: 'This service transformed our product workflow!'
-  },
-  {
-    name: 'Bob Tran',
-    position: 'CTO, WebCorp',
-    comment: 'Fast delivery & excellent support!'
-  },
-  {
-    name: 'Alice Nguyen',
-    position: 'CEO, TechOne',
-    comment: 'This service transformed our product workflow!'
-  },
-  {
-    name: 'Bob Tran',
-    position: 'CTO, WebCorp',
-    comment: 'Fast delivery & excellent support!'
-  },
-  {
-    name: 'Alice Nguyen',
-    position: 'CEO, TechOne',
-    comment: 'This service transformed our product workflow!'
-  },
-  {
-    name: 'Bob Tran',
-    position: 'CTO, WebCorp',
-    comment: 'Fast delivery & excellent support!'
-  }
-];
-
 export const FOOTER_LINKS = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about' },
   { label: 'Contact', href: '/contact' }
 ];
+export const BANNER_DATA = [
+  {
+    image: 'assets/images/hoodie-model.png',
+    title: 'ÁO HOODIE FTU',
+    price: '240.000',
+    desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
+  },
+  {
+    image: 'assets/images/bomber-model.png',
+    title: 'ÁO BOMBER FTU',
+    price: '240.000',
+    desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
+  }
+]

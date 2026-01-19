@@ -1,48 +1,47 @@
-<section class="contact-section" id="contact">
-  <div class="container">
+<section class="contact">
+  <div class="contact__overlay"></div>
 
-    <div class="contact-header">
-      <h2>Get in Touch</h2>
-      <p>We’re here to help. Fill out the form and we’ll get back to you as soon as possible.</p>
-    </div>
+  <div class="contact__container">
+    <div class="contact__card">
+      <h2 class="contact__title">ĐỂ LẠI LỜI NHẮN CHO CHÚNG TÔI</h2>
+      <p class="contact__desc">
+        Bạn có bất kì câu hỏi nào về sản phẩm,
+        hãy để lại lời nhắn cho chúng tôi được hỗ trợ nhé.
+      </p>
 
-    <div class="contact-content">
-      <!-- Contact Info -->
-      <div class="contact-info">
-        <div class="info-block">
-          <h3>Email Us</h3>
-          <p>support</p>
-        </div>
-        <div class="info-block">
-          <h3>Call Us</h3>
-          <p>+1 (555) 123-4567</p>
-        </div>
-        <div class="info-block">
-          <h3>Location</h3>
-          <p>123 Main Street, City, Country</p>
-        </div>
-      </div>
-
-      <!-- Contact Form -->
-      <form class="contact-form" [formGroup]="contactForm" (ngSubmit)="onSubmit()">
-        <div class="form-group">
-          <label for="name">Name</label>
-          <input type="text" id="name" formControlName="name" placeholder="Your Name">
-        </div>
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" formControlName="email" placeholder="Your Email">
-        </div>
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" formControlName="message" rows="5" placeholder="Your Message"></textarea>
+      <form class="contact__form">
+        <div class="contact__row">
+          <input
+            type="text"
+            class="contact__input"
+            placeholder="Họ và tên"
+          />
+          <input
+            type="text"
+            class="contact__input"
+            placeholder="Số điện thoại"
+          />
         </div>
 
-        <button type="submit" class="btn btn--primary" [disabled]="contactForm.invalid">
-          Send Message
+        <input
+          type="email"
+          class="contact__input"
+          placeholder="Email"
+        />
+
+        <textarea
+          class="contact__textarea"
+          placeholder="Nhập"
+        ></textarea>
+
+        <button type="submit" class="contact__btn">
+          LIÊN HỆ
         </button>
       </form>
     </div>
-
+  </div>
+</section>
+<section class="banner">
+  <div class="banner__inner">
   </div>
 </section>

@@ -1,0 +1,115 @@
+<section class="fashion">
+  <h1 class="fashion__title">Phụ kiện & Thời trang</h1>
+  <div class="fashion__container">
+    <aside class="filter">
+      <h3 class="filter__title">Danh mục sản phẩm</h3>
+
+      <!-- CATEGORY -->
+      <ul class="filter__category">
+        <li class="filter__category-item is-active">Tất cả (50)</li>
+        <li class="filter__category-item">Áo Hoodie (12)</li>
+        <li class="filter__category-item">Áo phông (18)</li>
+        <li class="filter__category-item">Áo polo (8)</li>
+        <li class="filter__category-item">Cốc (6)</li>
+        <li class="filter__category-item">Túi canvas (6)</li>
+      </ul>
+
+      <!-- PRICE -->
+      <div class="filter__section">
+        <h4 class="filter__section-title">Giá</h4>
+
+        <input
+          type="range"
+          class="filter__range"
+          min="0"
+          max="1000000"
+          step="50000"
+        />
+
+        <div class="filter__price">
+          <span>0</span>
+          <span>1.000.000</span>
+        </div>
+      </div>
+
+      <!-- COLOR -->
+      <div class="filter__section">
+        <h4 class="filter__section-title">Màu sắc</h4>
+
+        <label class="filter__checkbox">
+          <input type="checkbox">
+          <span class="filter__checkmark filter__checkmark--red"></span>
+          <span class="filter__label">Đỏ</span>
+        </label>
+
+        <label class="filter__checkbox">
+          <input type="checkbox">
+          <span class="filter__checkmark filter__checkmark--green"></span>
+          <span class="filter__label">Xanh dương</span>
+        </label>
+
+        <label class="filter__checkbox">
+          <input type="checkbox">
+          <span class="filter__checkmark filter__checkmark--black"></span>
+          <span class="filter__label">Đen</span>
+        </label>
+
+        <label class="filter__checkbox">
+          <input type="checkbox">
+          <span class="filter__checkmark filter__checkmark--blue"></span>
+          <span class="filter__label">Xanh</span>
+        </label>
+
+        <label class="filter__checkbox">
+          <input type="checkbox">
+          <span class="filter__checkmark filter__checkmark--gray"></span>
+          <span class="filter__label">Trắng</span>
+        </label>
+      </div>
+
+      <!-- SIZE -->
+      <div class="filter__section">
+        <h4 class="filter__section-title">Kích cỡ</h4>
+
+        <label class="filter__checkbox">
+          <input type="checkbox">
+          <span class="filter__label">Size S</span>
+        </label>
+
+        <label class="filter__checkbox">
+          <input type="checkbox">
+          <span class="filter__label">Size M</span>
+        </label>
+
+        <label class="filter__checkbox">
+          <input type="checkbox">
+          <span class="filter__label">Size L</span>
+        </label>
+
+        <label class="filter__checkbox">
+          <input type="checkbox">
+          <span class="filter__label">Size XL</span>
+        </label>
+
+        <label class="filter__checkbox">
+          <input type="checkbox">
+          <span class="filter__label">Size XXL</span>
+        </label>
+      </div>
+
+      <!-- ACTION -->
+      <div class="filter__actions">
+        <button class="btn btn--outline">Áp dụng</button>
+        <button class="btn btn--primary">Làm mới</button>
+      </div>
+    </aside>
+
+    <div class="fashion__list">
+      <app-product-card
+        *ngFor="let p of products"
+        [product]="p"
+      ></app-product-card>
+    </div>
+  </div>
+
+</section>

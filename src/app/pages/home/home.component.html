@@ -1,5 +1,3 @@
-
-
 <section class="hero">
   <div class="hero-container">
     <div class="hero-content">
@@ -7,29 +5,76 @@
       <p>{{ hero.subtitle }}</p>
       <div class="hero-cta">
         <button class="btn btn--primary">{{ hero.ctaPrimary }}</button>
-        <button class="btn btn--outline">{{ hero.ctaSecondary }}</button>
       </div>
     </div>
-    <img [src]="hero.imageUrl" alt="Hero image">
-  </div>
-</section>
-
-<section id="features" class="features">
-  <div class="features-list">
-    <div class="feature-card" *ngFor="let f of features">
-      <img [src]="f.icon" alt="{{ f.title }} icon">
-      <h3>{{ f.title }}</h3>
-      <p>{{ f.desc }}</p>
+    <div class="hero-image">
+      <img [src]="hero.imageUrl" alt="Hero image">
+    </div>
+    <div class="hero-image__top">
+      <img [src]="hero.imageTopUrl" alt="Hero image">
+    </div>
+    <div class="hero-image__bottom">
+      <img [src]="hero.imageBottomUrl" alt="Hero image">
     </div>
   </div>
 </section>
 
-<section id="testimonials" class="testimonials">
-  <h2>Testimonials</h2>
-  <div class="test-list">
-    <div *ngFor="let t of testimonials" class="test-card">
-      <p>"{{ t.comment }}"</p>
-      <span>- {{ t.name }}, {{ t.position }}</span>
+<section id="features" class="product">
+  <div class="product-title">SẢN PHẨM NỔI BẬT</div>
+  <div class="product-list">
+    <app-product-card
+      *ngFor="let p of topProducts"
+      [product]="p"
+    ></app-product-card>
+  </div>
+
+  <button class="btn btn--primary">
+    <a href="/fashion">XEM THÊM SẢN PHẨM</a>
+  </button>
+</section>
+<section class="banner">
+  <div class="banner__inner">
+    <div class="banner__container" *ngIf="banners.length">
+
+      <!-- IMAGE -->
+      <div class="banner__image">
+        <img
+          [src]="banners[activeBannerIndex].image"
+          [alt]="banners[activeBannerIndex].title"
+        >
+      </div>
+
+      <!-- CONTENT -->
+      <div class="banner__content">
+        <h2 class="banner__title">
+          {{ banners[activeBannerIndex].title }}
+        </h2>
+
+        <p class="banner__price">
+          CHỈ TỪ {{ banners[activeBannerIndex].price }} đ
+        </p>
+
+        <p class="banner__desc">
+          {{ banners[activeBannerIndex].desc }}
+        </p>
+
+        <button class="btn btn--outline banner__btn">
+          MUA NGAY
+        </button>
+
+        <!-- DOTS -->
+        <div class="banner__dots">
+          <span
+            *ngFor="let b of banners; let i = index"
+            class="banner__dot"
+            [class.is-active]="i === activeBannerIndex"
+            (click)="selectBanner(i)"
+          ></span>
+        </div>
+
+      </div>
     </div>
   </div>
 </section>
+
+

@@ -1,0 +1,145 @@
+.product-card {
+  max-width: 34.4rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  @media screen and (max-width: 1024px) {
+  }
+  @media screen and (max-width: 768px){
+    width: 100%;
+    max-width: 100%;
+  }
+  &__image {
+    overflow: hidden;
+    border-radius: 0.5rem;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__content {
+    padding: 1.4rem 2.3rem;
+    border: 0.1rem solid #ECECEC;
+    background: #fff;
+    border-radius: 0.5rem;
+  }
+
+  &__title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    text-align: left;
+  }
+
+  &__price {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+
+    &--current {
+      color: #e11d48;
+      font-weight: 700;
+    }
+
+    &--old {
+      color: #9ca3af;
+      text-decoration: line-through;
+      font-size: 14px;
+    }
+  }
+
+  &__option {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  &__label {
+    font-size: 14px;
+    color: #374151;
+    margin-bottom: 6px;
+    display: block;
+  }
+
+  /* ===== COLORS ===== */
+  &__colors {
+    display: flex;
+    gap: 8px;
+  }
+
+  &__color {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 1px solid #71757c;
+    cursor: pointer;
+
+    &--blue { background: #1e3a8a; }
+    &--red { background: #e11d48; }
+    &--gray { background: #d1d5db; }
+    &--white { background: #fff; }
+    &--black { background: #111827;}
+    &.is-active {
+      outline: 2px solid #111827;
+      outline-offset: 2px;
+      border: 0.1rem solid   #111827;
+    }
+  }
+
+  /* ===== SIZES ===== */
+  &__sizes {
+    display: flex;
+    gap: 8px;
+  }
+
+  &__size {
+    min-width: 36px;
+    height: 36px;
+    border-radius: 999px;
+    border: 1px solid #e5e7eb;
+    background: #fff;
+    font-size: 14px;
+    &.is-active{
+      border: 0.1rem solid #000;
+    }
+  }
+}
+.product {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  background: #fff;
+  padding: 5rem 2rem 20rem;
+  text-align: center;
+  @media (max-width: 1024px) {
+    padding: 5rem 2rem 34rem;
+  }
+  @media (max-width: 500px){
+    padding: 5rem 2rem 24rem;
+  }
+  .btn{
+    margin-top: 4rem;
+  }
+  &-list {
+    max-width: 140.4rem;
+    margin: auto;
+    display: flex;
+    gap: 1.8rem;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+  &-title{
+    font-size: 3.2rem;
+    font-weight: 700;
+    font-family: 'Baloo Bhaijaan 2', cursive;
+    text-align: center;
+  }
+}

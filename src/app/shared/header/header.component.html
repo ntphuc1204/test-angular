@@ -1,25 +1,97 @@
-<header class="header">
-  <nav class="nav">
-    <a class="logo" routerLink="/">DevSite</a>
+<header class="site-header">
+  <!-- TOP BAR -->
+  <div class="site-header__top-logo">
+    <div class="header__top-logo">
+      <a href="/">
+        <img src="assets/icons/logo.svg" alt="Logo" />
+      </a>
+    </div>
+  </div>
+  <div class="site-header__top">
+    <div class="site-header__social">
+      <a href="#" class="site-header__social-link">
+        <i class="icon icon--facebook"></i>
+      </a>
+      <a href="#" class="site-header__social-link">
+        <i class="icon icon--instagram"></i>
+      </a>
+    </div>
 
-    <!-- NAV LIST -->
-    <ul class="nav-list" [class.is-open]="menuOpen">
-      <li><a routerLink="/" (click)="closeMenu()">Home</a></li>
-      <li><a fragment="features" (click)="closeMenu()">Features</a></li>
-      <li><a fragment="testimonials" (click)="closeMenu()">Testimonials</a></li>
-      <li><a routerLink="/contact" (click)="closeMenu()">Contact</a></li>
-    </ul>
+    <div class="site-header__info">
+      <p class="site-header__text">
+        <span class="site-header__text--highlight">
+          Ưu đãi hè lên đến 15% cho tân sinh viên FTU <br>
+          Giao hàng freeship cho các đơn hàng trên 500.000 VND <br>
+        </span>
+        Tận hưởng giảm giá 25% khi mua hàng với mã WELCOME28
+      </p>
+    </div>
+  </div>
 
-    <!-- ACTION -->
-    <div class="nav-actions">
-      <div class="btn btn--primary">Sign In</div>
+  <!-- MAIN HEADER -->
+  <div class="site-header__main">
+    <div class="site-header__logo">
+      <a href="/">
+        <img src="assets/icons/logo.svg" alt="Logo" />
+      </a>
+    </div>
 
-      <!-- MOBILE ICON -->
-      <button class="menu-toggle" (click)="toggleMenu()">
-        <span></span>
-        <span></span>
-        <span></span>
+    <nav class="site-header__nav">
+      <ul class="site-header__menu">
+        <li class="site-header__item">
+          <a
+            routerLink="/"
+            routerLinkActive="site-header__link--active"
+            [routerLinkActiveOptions]="{ exact: true }"
+            class="site-header__link"
+          >
+            Trang chủ
+          </a>
+        </li>
+
+        <li class="site-header__item">
+          <a
+            routerLink="/fashion"
+            routerLinkActive="site-header__link--active"
+            class="site-header__link"
+          >
+            Phụ kiện & Thời trang
+          </a>
+        </li>
+
+        <li class="site-header__item">
+          <a
+            routerLink="/gift"
+            routerLinkActive="site-header__link--active"
+            class="site-header__link"
+          >
+            Quà tặng & Lưu niệm
+          </a>
+        </li>
+
+        <li class="site-header__item">
+          <a
+            routerLink="/contact"
+            routerLinkActive="site-header__link--active"
+            class="site-header__link"
+          >
+            Liên hệ
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+
+    <div class="site-header__actions">
+      <button class="site-header__action">
+        <i class="icon icon--search"></i>
+      </button>
+      <button class="site-header__action">
+        <i class="icon icon--user"></i>
+      </button>
+      <button class="site-header__action">
+        <i class="icon icon--cart"></i>
       </button>
     </div>
-  </nav>
+  </div>
 </header>

@@ -1,0 +1,67 @@
+<div
+  class="product-card"
+  (click)="goToDetail()"
+>
+
+  <div class="product-card__image">
+    <img [src]="product.icon" [alt]="product.title">
+  </div>
+
+  <div class="product-card__content">
+    <h3 class="product-card__title">
+      {{ product.title }}
+    </h3>
+
+    <div class="product-card__price">
+      <span class="product-card__price--current">
+        {{ product.price }} đ
+      </span>
+
+      <span
+        class="product-card__price--old"
+        *ngIf="product.priceOld"
+      >
+        {{ product.priceOld }} đ
+      </span>
+    </div>
+
+    <!-- COLORS -->
+    <div
+      class="product-card__option"
+      *ngIf="product.colors?.length"
+    >
+      <span class="product-card__label">Màu sắc:</span>
+
+      <div class="product-card__colors">
+        <button
+          *ngFor="let color of product.colors"
+          class="product-card__color"
+          [ngClass]="'product-card__color--' + color"
+          [class.is-active]="color === selectedColor"
+          (click)="selectColor(color); $event.stopPropagation()"
+        ></button>
+
+      </div>
+    </div>
+
+    <!-- SIZES -->
+    <div
+      class="product-card__option"
+      *ngIf="product.sizes?.length"
+    >
+      <span class="product-card__label">Kích cỡ:</span>
+
+      <div class="product-card__sizes">
+        <button
+          *ngFor="let size of product.sizes"
+          class="product-card__size"
+          [class.is-active]="size === selectedSize"
+          (click)="selectSize(size); $event.stopPropagation()"
+          type="button"
+        >
+          {{ size }}
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,79 @@
+<section class="product-detail" *ngIf="product">
+  <div class="product-detail__container">
+
+    <!-- IMAGE -->
+    <div class="product-detail__image">
+      <img [src]="product.icon" [alt]="product.title">
+    </div>
+
+    <!-- INFO -->
+    <div class="product-detail__info">
+      <h1 class="product-detail__title">
+        {{ product.title }}
+      </h1>
+
+      <div class="product-detail__price">
+        <span class="product-detail__price--current">
+          {{ product.price }} đ
+        </span>
+
+        <span
+          *ngIf="product.priceOld"
+          class="product-detail__price--old"
+        >
+          {{ product.priceOld }} đ
+        </span>
+      </div>
+
+      <p class="product-detail__desc">
+        {{ product.desc }}
+      </p>
+
+      <!-- COLORS -->
+      <div
+        class="product-detail__option"
+        *ngIf="product.colors?.length"
+      >
+        <span>Màu sắc:</span>
+
+        <div class="product-detail__colors">
+          <button
+            *ngFor="let color of product.colors"
+            class="product-detail__color product-detail__color--{{ color }}"
+            [class.is-active]="color === selectedColor"
+            (click)="selectColor(color)"
+            type="button"
+          ></button>
+        </div>
+      </div>
+
+      <!-- SIZES -->
+      <div
+        class="product-detail__option"
+        *ngIf="product.sizes?.length"
+      >
+        <span>Kích cỡ:</span>
+
+        <div class="product-detail__sizes">
+          <button
+            *ngFor="let size of product.sizes"
+            class="product-detail__size"
+            [class.is-active]="size === selectedSize"
+            (click)="selectSize(size)"
+            type="button"
+          >
+            {{ size }}
+          </button>
+        </div>
+      </div>
+
+      <!-- ACTION -->
+      <div class="product-detail__actions">
+        <button class="btn btn--primary">
+          Thêm vào giỏ hàng
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>

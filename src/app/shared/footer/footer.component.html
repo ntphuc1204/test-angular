@@ -1,9 +1,70 @@
-
 <footer class="footer">
-  <ul>
-    <li *ngFor="let link of footerLinks">
-      <a [href]="link.href">{{ link.label }}</a>
-    </li>
-  </ul>
-  <p>© 2026 DevSite. All rights reserved.</p>
+  <div class="footer__container">
+
+    <!-- BRAND -->
+    <div class="footer__brand">
+      <div class="footer__logo">
+        <img src="assets/icons/logo.svg" alt="FTU Shop">
+      </div>
+
+      <p class="footer__desc">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+        eiusmod tempor incididunt ut labore.
+      </p>
+
+      <ul class="footer__contact">
+        <li>📍 91 Phố Chùa Láng, Láng Thượng</li>
+        <li>🕒 08:00 - 17:00 Thứ Hai đến Thứ Sáu</li>
+        <li>📞 0242 3855 5185</li>
+      </ul>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="footer__column">
+      <h4 class="footer__title">VỀ CHÚNG TÔI</h4>
+      <ul class="footer__links">
+        <li><a href="#">Sản phẩm</a></li>
+        <li><a href="#">Giới thiệu</a></li>
+        <li><a href="#">Liên hệ</a></li>
+      </ul>
+    </div>
+
+    <!-- SUPPORT -->
+    <div class="footer__column">
+      <h4 class="footer__title">HỖ TRỢ</h4>
+      <ul class="footer__links">
+        <li><a href="#">Hướng dẫn mua hàng</a></li>
+        <li><a href="#">Chính sách thanh toán</a></li>
+        <li><a href="#">Quy định đổi trả</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </div>
+
+    <!-- NEWSLETTER -->
+    <div class="footer__column footer__newsletter">
+      <h4 class="footer__title">ĐĂNG KÝ ĐỂ NHẬN TIN</h4>
+      <p class="footer__newsletter-text">
+        Sed ut perspiciatis unde omnis iste natus
+        error sit voluptatem accusantium doloremque.
+      </p>
+
+      <form class="footer__form">
+        <input
+          type="email"
+          placeholder="Email"
+          class="footer__input"
+        >
+        <button class="footer__submit" type="submit">→</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="footer__bottom">
+    <p>
+      Copyright © 2024 Foreign Trade University.
+      All Rights Reserved.
+    </p>
+  </div>
 </footer>

@@ -1,0 +1,30 @@
+.breadcrumb {
+  padding: 1.2rem 2rem;
+  width: 100%;
+
+  &-container {
+    max-width: 140.4rem;
+    margin: 0 auto;
+    font-size: 1.4rem;
+  }
+
+  &-link {
+    color: #6b7280;
+    text-decoration: none;
+
+    &:hover {
+      color: #AF1F24;
+    }
+
+    &.is-current {
+      color: #111827;
+      font-weight: 600;
+      cursor: default;
+    }
+  }
+
+  &-separator {
+    margin: 0 0.6rem;
+    color: #9ca3af;
+  }
+}
