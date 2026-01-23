@@ -7,39 +7,7 @@ export const HERO_DATA = {
   imageBottomUrl: 'assets/images/hero-image-bottom.png'
 };
 
-export const FEATURES_DATA = [
-  {
-    icon: 'assets/images/feature01.png',
-    title: 'Hoodie FTU',
-    price: '399.000',
-    priceOld: '399.000',
-    colors: ['blue', 'red', 'gray'],
-    sizes: ['S', 'M', 'L']
-  },
-  {
-    icon: 'assets/images/feature02.png',
-    title: 'Boober FTU',
-    price: '399.000',
-    colors: ['black'],
-    sizes: ['M', 'L', 'XL']
-  },
-  {
-    icon: 'assets/images/feature03.png',
-    title: 'Áo phông 1960',
-    price: '399.000',
-    priceOld: '399.000',
-    colors: ['white', 'gray'],
-    sizes: ['S', 'M']
-  },
-  {
-    icon: 'assets/images/feature04.png',
-    title: 'Áo phông FTU',
-    price: '399.000',
-    priceOld: '',
-    colors: ['white', 'gray'],
-    sizes: ['S', 'M']
-  }
-];
+
 export const FOOTER_LINKS = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about' },

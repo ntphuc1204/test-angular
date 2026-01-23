@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { HERO_DATA, FEATURES_DATA, BANNER_DATA, FOOTER_LINKS } from '../../data/data';
+import { HERO_DATA, BANNER_DATA, FOOTER_LINKS } from '../../data/data';
 import { ProductService } from '../../service/product.service';
 import { Product } from '../../models/product.model';
 import { ProductCardComponent } from '../../shared/product-card/product-card.component';
@@ -14,7 +14,6 @@ import { ProductCardComponent } from '../../shared/product-card/product-card.com
 })
 export class HomeComponent {
   hero = HERO_DATA;
-  features = FEATURES_DATA;
   footerLinks = FOOTER_LINKS;
   banners = BANNER_DATA;
   activeBannerIndex = 0;

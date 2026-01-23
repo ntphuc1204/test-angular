@@ -72,7 +72,6 @@
     margin-top: 0.8rem;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     @media screen and (max-width:768px){
-      flex-direction: column;
       align-items: center;
     }
   }
@@ -135,6 +134,51 @@
 
     &:hover {
       color: #d32f2f;
+    }
+  }
+}
+.site-header {
+  &__hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    span {
+      width: 24px;
+      height: 2px;
+      background: #111;
+      display: block;
+    }
+
+    @media screen and (max-width: 768px) {
+      display: flex;
+    }
+  }
+  &__nav {
+    @media screen and (max-width: 768px) {
+      width: 100%;
+      display: none;
+    }
+
+    &.is-open {
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+  }
+
+  &__menu {
+    @media screen and (max-width: 768px) {
+      position: absolute;
+      top: 0;
+      background: #fff;
+      width: 100%;
+      padding: 1.6rem 0;
+      border-top: 1px solid #eee;
+      z-index: 100;
     }
   }
 }

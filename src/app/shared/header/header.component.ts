@@ -10,7 +10,7 @@ import { RouterModule } from '@angular/router';
 })
 export class HeaderComponent {
   menuOpen = false;
-
+  isMenuOpen = false;
   toggleMenu() {
     this.menuOpen = !this.menuOpen;
   }
@@ -18,4 +18,5 @@ export class HeaderComponent {
   closeMenu() {
     this.menuOpen = false;
   }
+
 }

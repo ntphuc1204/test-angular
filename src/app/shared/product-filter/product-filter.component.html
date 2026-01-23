@@ -1,0 +1,75 @@
+<aside class="filter">
+  <h3 class="filter__title">Danh mục sản phẩm</h3>
+
+  <!-- CATEGORY -->
+  <ul class="filter__category">
+    <li
+      *ngFor="let c of categories"
+      class="filter__category-item"
+      [class.is-active]="selectedCategory === c.key"
+      (click)="selectedCategory = c.key; applyFilter()"
+    >
+      {{ c.label }} ({{ getCategoryCount(c.key) }})
+    </li>
+  </ul>
+
+  <!-- PRICE -->
+  <div class="filter__section">
+    <h4 class="filter__section-title">Giá</h4>
+
+    <input
+      type="range"
+      min="0"
+      max="1000000"
+      step="50000"
+      [(ngModel)]="maxPrice"
+      (change)="applyFilter()"
+    />
+
+    <div class="filter__price-current">
+      {{ maxPrice | number:'1.0-0' }} đ
+    </div>
+  </div>
+
+  <!-- COLOR -->
+  <div class="filter__section">
+    <h4 class="filter__section-title">Màu sắc</h4>
+
+    <label
+      class="filter__checkbox"
+      *ngFor="let c of ['red','blue','black','gray']"
+      [class.is-active]="selectedColors.includes(c)"
+    >
+      <input
+        type="checkbox"
+        [checked]="selectedColors.includes(c)"
+        (change)="toggleColor(c); applyFilter()"
+      />
+      <span class="filter__label">{{ c }}</span>
+    </label>
+  </div>
+
+  <!-- SIZE -->
+  <div class="filter__section">
+    <h4 class="filter__section-title">Kích cỡ</h4>
+
+    <label
+      class="filter__checkbox"
+      *ngFor="let s of ['S','M','L','XL','350ml','500ml']"
+      [class.is-active]="selectedSizes.includes(s)"
+    >
+      <input
+        type="checkbox"
+        [checked]="selectedSizes.includes(s)"
+        (change)="toggleSize(s); applyFilter()"
+      />
+      <span class="filter__label">{{ s }}</span>
+    </label>
+  </div>
+
+  <!-- ACTION -->
+  <div class="filter__actions">
+    <button class="btn btn--outline" (click)="applyFilter()">Áp dụng</button>
+    <button class="btn btn--primary" (click)="resetFilter()">Làm mới</button>
+  </div>
+</aside>

@@ -35,7 +35,14 @@ export const routes: Routes = [
           import('./pages/product-detail/product-detail.component')
             .then(m => m.ProductDetailComponent),
         data: { breadcrumb: 'Chi tiết sản phẩm' }
-      }
+      },
+      {
+        path: 'souvenirs',
+        loadComponent: () =>
+          import('./pages/souvenirs/souvenirs.component')
+            .then(m => m.SouvenirsComponent),
+        data: { breadcrumb: 'QÙA TẶNG & LƯU NIỆM' }
+      },
 
     ]
   },

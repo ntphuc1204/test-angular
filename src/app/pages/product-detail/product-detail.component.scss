@@ -1,5 +1,4 @@
 .product-detail {
-  padding: 4rem 2rem;
   background: #fff;
 
   &__container {
@@ -8,6 +7,7 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 4rem;
+    padding: 4rem 2rem;
 
     @media (max-width: 768px) {
       grid-template-columns: 1fr;
@@ -93,4 +93,76 @@
   &__actions {
     margin-top: 3rem;
   }
+}
+.banner {
+  background-image: url('/assets/images/banner-bg.jpg');
+  background-size: cover;
+  width: 100%;
+  color: #fff;
+  .banner__inner{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(175, 31, 36, 0.8);
+    min-height: 50.6rem;
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+.product-tabs {
+  max-width: 120rem;
+  width: 100%;
+  &__container {
+
+    margin: 0 auto;
+    position: relative;
+  }
+
+  /* ===== TAB HEADER ===== */
+  &__header {
+    display: flex;
+    gap: 0.8rem;
+    position: absolute;
+    top: -3.2rem;
+    left: 2rem;
+  }
+
+  &__tab {
+    padding: 0.8rem 2rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+    border: 1px solid #e5e5e5;
+    background: #f5f5f5;
+    cursor: pointer;
+    border-radius: 0.6rem 0.6rem 0 0;
+    transition: all 0.25s ease;
+
+    &:hover {
+      background: #fff;
+    }
+
+    &--active {
+      background: #fff;
+      border-bottom: none;
+      color: #000;
+    }
+  }
+
+  /* ===== CONTENT ===== */
+  &__content {
+    background: #fff;
+    color: #000;
+    border-radius: 0.8rem;
+    padding: 3.2rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  }
+
+  &__title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 1.6rem
+  }
+
 }

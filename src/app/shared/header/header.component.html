@@ -36,7 +36,11 @@
       </a>
     </div>
 
-    <nav class="site-header__nav">
+
+    <nav
+      class="site-header__nav"
+      [class.is-open]="isMenuOpen"
+    >
       <ul class="site-header__menu">
         <li class="site-header__item">
           <a
@@ -61,7 +65,7 @@
 
         <li class="site-header__item">
           <a
-            routerLink="/gift"
+            routerLink="/souvenirs"
             routerLinkActive="site-header__link--active"
             class="site-header__link"
           >
@@ -80,18 +84,13 @@
         </li>
       </ul>
     </nav>
-
-
-    <div class="site-header__actions">
-      <button class="site-header__action">
-        <i class="icon icon--search"></i>
-      </button>
-      <button class="site-header__action">
-        <i class="icon icon--user"></i>
-      </button>
-      <button class="site-header__action">
-        <i class="icon icon--cart"></i>
-      </button>
-    </div>
+    <button
+    class="site-header__hamburger"
+    (click)="isMenuOpen = !isMenuOpen"
+  >
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
   </div>
 </header>
