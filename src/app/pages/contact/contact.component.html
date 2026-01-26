@@ -22,6 +22,12 @@
             placeholder="Số điện thoại"
           />
         </div>
+        <mat-form-field class="contact__datepicker" appearance="fill">
+          <mat-label>日付を選択</mat-label>
+          <input matInput [matDatepicker]="picker">
+          <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+          <mat-datepicker #picker></mat-datepicker>
+        </mat-form-field>
 
         <input
           type="email"
