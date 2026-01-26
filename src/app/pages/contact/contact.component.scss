@@ -113,3 +113,78 @@
     padding: 2.4rem;
   }
 }
+::ng-deep {
+  .contact__datepicker {
+    .mat-datepicker-content-container{
+      border-radius: 18px 18px 0 0;
+    }
+    .mat-mdc-text-field-wrapper {
+      background: linear-gradient(135deg, #ff9aeb, #8ec5ff);
+      border-radius: 14px;
+    }
+
+    input {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .mat-mdc-floating-label {
+      color: #fff7ff !important;
+      font-weight: 500;
+    }
+
+    .mat-datepicker-toggle {
+      color: #ffffff;
+    }
+  }
+
+  /* Popup calendar */
+  .mat-datepicker-content {
+    background: linear-gradient(145deg, #ffffff, #f3f8ff);
+    border-radius: 18px;
+    color: #333;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  }
+
+  /* Header */
+  .mat-calendar-header {
+    background: linear-gradient(135deg, #ff7eb3, #ff758c);
+    color: #fff;
+    border-radius: 18px 18px 0 0;
+  }
+
+  /* Thứ */
+  .mat-calendar-table-header th {
+    color: #444;
+    font-weight: 600;
+  }
+
+  /* Ngày */
+  .mat-calendar-body-cell-content {
+    color: #333;
+    border-radius: 50%;
+    transition: all 0.25s ease;
+  }
+
+  /* Hover */
+  .mat-calendar-body-cell:hover .mat-calendar-body-cell-content {
+    background: rgba(255, 126, 179, 0.25);
+  }
+
+  /* Ngày được chọn */
+  .mat-calendar-body-selected {
+    background: linear-gradient(135deg, #6a5cff, #00c6ff) !important;
+    color: #fff !important;
+    box-shadow: 0 0 12px rgba(0, 198, 255, 0.6);
+  }
+
+  /* Ngày hôm nay */
+  .mat-calendar-body-today:not(.mat-calendar-body-selected) {
+    border: 2px solid #ff7eb3;
+  }
+
+  .mat-calendar-previous-button,
+  .mat-calendar-next-button {
+    color: #fff;
+  }
+}
