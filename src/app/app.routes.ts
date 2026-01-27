@@ -43,6 +43,13 @@ export const routes: Routes = [
             .then(m => m.SouvenirsComponent),
         data: { breadcrumb: 'QÙA TẶNG & LƯU NIỆM' }
       },
+      {
+        path: 'chart',
+        loadComponent: () =>
+          import('./pages/chart/chart.component')
+            .then(m => m.ChartComponent),
+        data: { breadcrumb: 'Chart' }
+      },
 
     ]
   },

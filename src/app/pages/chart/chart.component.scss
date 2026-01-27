@@ -1,0 +1,30 @@
+.chart-wrapper {
+  background: #fff;
+  border: 1px solid #dcdcdc;
+  padding: 16px 20px 20px;
+  border-radius: 4px;
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow-x: auto;
+}
+
+.chart{
+  border: 1px solid #000000;
+  padding: 20px;
+}
+// /* responsive */
+// @media (max-width: 1024px) {
+//   canvas {
+//     height: 300px !important;
+//   }
+// }
+
+// @media (max-width: 768px) {
+//   .chart-wrapper {
+//     padding: 12px;
+//   }
+
+//   canvas {
+//     height: 260px !important;
+//   }
+// }
