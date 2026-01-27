@@ -27,3 +27,14 @@ export const BANNER_DATA = [
     desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
   }
 ]
+export const OVERTIME_MONTH_LABELS = [
+  '',
+  '1月', '2月', '3月', '4月', '5月', '6月',
+  '7月', '8月', '9月', '10月', '11月', '12月', ''
+];
+
+export const OVERTIME_MONTH_DATA = [
+  null,
+  20, 30, 10, 6, 21, 40, 25, 15, 13, 21, 8, 25,
+  null
+];
